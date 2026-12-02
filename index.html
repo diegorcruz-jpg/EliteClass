@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login EliteClass</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+    <main class="container">
+        <form id="loginForm">
+            <h1>Login EliteClass</h1>
+
+            <div class="input-box">
+                <input
+                    id="username"
+                    placeholder="Usuário"
+                    type="text"
+                    required
+                >
+            </div>
+
+            <div class="input-box">
+                <input
+                    id="password"
+                    placeholder="Senha (apenas Professores)"
+                    type="password"
+                >
+            </div>
+
+            <div class="input-box" id="roleCheckboxDiv">
+                <label>
+                    <input type="checkbox" id="isProfessor">
+                    Sou Professor
+                </label>
+            </div>
+
+            <button type="submit" class="logar">Login</button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
