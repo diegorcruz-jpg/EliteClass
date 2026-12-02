@@ -1,0 +1,515 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+/* =========================
+   TELA DE LOGIN
+========================= */
+
+.login-page {
+    background:
+        linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+        url('https://www.consed.org.br/storage/news/slajlxu52mt2fxt7xllw9hup2sjvx8.jpeg');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+.container {
+    width: 420px;
+    max-width: 95%;
+
+    background: rgba(0,0,0,.45);
+    border: 2px solid rgba(255,255,255,.2);
+
+    border-radius: 15px;
+    padding: 35px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,.3);
+    backdrop-filter: blur(15px);
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 27px;
+}
+
+.input-box {
+    margin-bottom: 20px;
+}
+
+.input-box input[type="text"],
+.input-box input[type="password"] {
+    width: 100%;
+    padding: 13px 16px;
+
+    border-radius: 25px;
+    border: 2px solid #555;
+
+    background: #222;
+    color: white;
+
+    font-size: 15px;
+    outline: none;
+}
+
+.input-box input:focus {
+    border-color: #53adff;
+}
+
+#roleCheckboxDiv label {
+    font-size: 14px;
+    color: #ddd;
+}
+
+#roleCheckboxDiv input {
+    margin-right: 5px;
+}
+
+.logar {
+    width: 100%;
+    padding: 13px;
+
+    border: none;
+    border-radius: 25px;
+
+    background: #007acc;
+    color: white;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.logar:hover {
+    background: #005f99;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+#secret {
+    background: #f8f9fa;
+    color: #202124;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Cabeçalho */
+
+#secret header {
+    width: 100%;
+    max-width: 1200px;
+
+    min-height: 75px;
+    padding: 15px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #fff;
+    border-bottom: 1px solid #dadce0;
+}
+
+#dashboardTitle {
+    font-size: 24px;
+    font-weight: 500;
+    text-align: left;
+    margin: 0;
+}
+
+#logoutBtn {
+    width: auto;
+    padding: 9px 20px;
+
+    background: #e85d5d;
+    color: white;
+
+    border: none;
+    border-radius: 20px;
+
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#logoutBtn:hover {
+    background: #c73535;
+}
+
+/* Área principal */
+
+#secret #mainContent {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 15px auto;
+    padding: 20px;
+
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+/* =========================
+   CARDS DAS TURMAS
+========================= */
+
+.turma-list {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(250px, 1fr)
+    );
+
+    gap: 22px;
+    width: 100%;
+}
+
+.turma-card {
+    position: relative;
+
+    height: 296px;
+
+    background: white;
+    border: 1px solid #dadce0;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+
+    color: #202124;
+}
+
+.turma-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+    transform: translateY(-3px);
+}
+
+/* Cabeçalho colorido */
+
+.turma-header {
+    position: relative;
+
+    height: 100px;
+    padding: 16px;
+
+    color: white;
+    overflow: hidden;
+}
+
+.turma-header::after {
+    content: "";
+
+    position: absolute;
+
+    width: 100px;
+    height: 150px;
+
+    right: -45px;
+    top: 25px;
+
+    background: rgba(255,255,255,.17);
+
+    transform: rotate(35deg);
+}
+
+.turma-header h2 {
+    position: relative;
+    z-index: 1;
+
+    font-size: 20px;
+    font-weight: 500;
+
+    text-align: left;
+    margin: 0 0 8px;
+}
+
+.turma-header p {
+    position: relative;
+    z-index: 1;
+
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Logotipo */
+
+.turma-logo {
+    position: absolute;
+
+    top: 65px;
+    right: 16px;
+
+    width: 72px;
+    height: 72px;
+
+    background: white;
+    border-radius: 50%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 2;
+
+    color: #333;
+    border: 1px solid #eee;
+}
+
+.turma-logo span {
+    font-size: 28px;
+}
+
+.turma-logo small {
+    font-size: 6px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Descrição */
+
+.turma-descricao {
+    height: 138px;
+    padding: 15px 16px;
+
+    overflow: hidden;
+}
+
+.turma-descricao p {
+    font-size: 13px;
+    line-height: 18px;
+
+    color: #202124;
+
+    max-width: 78%;
+}
+
+/* Rodapé */
+
+.turma-footer {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 57px;
+
+    border-top: 1px solid #dadce0;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 28px;
+    padding: 0 18px;
+
+    color: #5f6368;
+}
+
+.turma-footer span {
+    font-size: 25px;
+}
+
+/* =========================
+   ÁREA DE ATIVIDADES
+========================= */
+
+#secret #mainContent h2 {
+    margin-bottom: 20px;
+    text-align: left;
+    font-size: 22px;
+}
+
+.notice {
+    background: #fff3cd;
+    color: #664d03;
+
+    padding: 15px;
+    border-radius: 10px;
+
+    margin-bottom: 15px;
+    border: 1px solid #ffe69c;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-list li {
+    background: white;
+    border: 1px solid #dadce0;
+
+    border-radius: 10px;
+    padding: 15px;
+
+    margin-bottom: 12px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+    color: #202124;
+}
+
+.task-list li.completed {
+    background: #e6f4ea;
+    color: #188038;
+    text-decoration: line-through;
+}
+
+.task-list button {
+    width: auto;
+    padding: 8px 14px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #1a73e8;
+    color: white;
+
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.task-list button.complete-btn {
+    background: #188038;
+}
+
+.task-list button.remove-btn {
+    background: #d93025;
+    margin-left: 5px;
+}
+
+/* Botão voltar */
+
+.voltar-btn {
+    width: auto;
+    margin-top: 20px;
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 20px;
+
+    background: #1a73e8;
+    color: white;
+
+    cursor: pointer;
+}
+
+/* =========================
+   FORMULÁRIOS PROFESSOR
+========================= */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #202124;
+    font-weight: 500;
+}
+
+.form-group textarea,
+#mainContent select {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #dadce0;
+    border-radius: 8px;
+
+    background: white;
+    color: #202124;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.post-btn {
+    width: auto;
+    padding: 10px 20px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #1a73e8;
+    color: white;
+
+    cursor: pointer;
+}
+
+.post-btn:hover,
+.voltar-btn:hover {
+    background: #1558b0;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 600px) {
+
+    #secret header {
+        padding: 15px 18px;
+    }
+
+    #dashboardTitle {
+        font-size: 22px;
+    }
+
+    #secret #mainContent {
+        padding: 10px;
+    }
+
+    .turma-list {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .turma-card {
+        width: 100%;
+        height: 296px;
+    }
+
+    .container {
+        padding: 25px;
+    }
+
+    .task-list li {
+        flex-wrap: wrap;
+    }
+}
